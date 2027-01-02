@@ -8,8 +8,10 @@ Transistor name and pinout: 2N2222A (NPN), E-B-C (to be confirmed)
 
 ## Day 2
 **Goal:** Build the one-transistor LED switch
-**What I did:** Wired Stage 2 on the breadboard with a green LED
+**What I did:** Wired Stage 2 on the breadboard with a green LED, added the second transistor and touch wires, and drew the schematic
 **Problems and fixes:** My first wiring had wrong jumpers, so I removed them and rebuilt it step by step
 **Status:** Not tested yet, no power supply
-**Next:** Build Stage 3 and test it in Tinkercad
+**Next:** Simulate in Tinkercad and get a power supply
 ![Day 2 circuit](photos/day2.jpg)
+![Breadboard](photos/day2.2.jpg)
+![Schematic](schematic/schematicday2.jpg)
